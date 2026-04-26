@@ -49,6 +49,11 @@ Proyek ini mengimplementasikan fitur navigasi kompleks dan manajemen data catata
  | <img width="328" height="717" alt="Screenshot 2026-04-26 173836" src="https://github.com/user-attachments/assets/a5a2ead8-d077-468d-b6f9-85b42af8bd11" />
  | <img width="329" height="717" alt="Screenshot 2026-04-26 173607" src="https://github.com/user-attachments/assets/769699e4-3e8f-4a81-ad2b-26205b3c8bb0" />
  |
+ ## 📸 Screenshots
+
+| Notes | Search | Favorites Tab | Tambah Notes |
+| :---: | :---: | :---: | :---: |
+| <img width="332" height="720" alt="Screenshot 2026-04-26 173742" src="https://github.com/user-attachments/assets/68819e6d-a3e8-4935-a6db-bc7b325ceffa" /> | <img width="334" height="718" alt="Screenshot 2026-04-26 174235" src="https://github.com/user-attachments/assets/ffae3d99-0483-4008-b2cb-49ef40a57de6" /> | <img width="328" height="717" alt="Screenshot 2026-04-26 173836" src="https://github.com/user-attachments/assets/ef076de4-bcb4-4b38-b900-f3ce3b7bc834" /> | <img width="329" height="717" alt="Screenshot 2026-04-26 173607" src="https://github.com/user-attachments/assets/c2b12932-c05c-4e6b-8720-41e77e14d2a2" /> |
 
 ---
 
