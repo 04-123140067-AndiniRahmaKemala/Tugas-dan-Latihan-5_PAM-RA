@@ -43,12 +43,12 @@ Proyek ini mengimplementasikan fitur navigasi kompleks dan manajemen data catata
 
 ## 📸 Screenshots
 | Notes & Search | Favorites Tab | Tambah Notes |
-| <img width="332" height="720" alt="Screenshot 2026-04-26 173742" src="https://github.com/user-attachments/assets/ffdac0f1-ffac-4e1d-b94a-18e15b86a4ed" /> <img width="334" height="718" alt="Screenshot 2026-04-26 174235" src="https://github.com/user-attachments/assets/02989e92-a849-4d5d-9583-45cf494145ca" />
->
- | <img width="328" height="717" alt="Screenshot 2026-04-26 173836" src="https://github.com/user-attachments/assets/46a5ff8e-db4c-4223-8675-2d321d3313b6" />
- | <img width="329" height="717" alt="Screenshot 2026-04-26 173607" src="https://github.com/user-attachments/assets/d354d7c0-4971-4ff7-9349-3968694d57a9" />
+| :---: | :---: | :---: | :---: |
+| <img width="332" height="720" alt="Screenshot 2026-04-26 173742" src="https://github.com/user-attachments/assets/63d96eba-3955-46b9-9c29-512385c5f2bd" /> | <img width="334" height="718" alt="Screenshot 2026-04-26 174235" src="https://github.com/user-attachments/assets/9d6bc00b-9e1f-4bad-9565-da520fea4319" />
+
+ | <img width="328" height="717" alt="Screenshot 2026-04-26 173836" src="https://github.com/user-attachments/assets/a5a2ead8-d077-468d-b6f9-85b42af8bd11" />
+ | <img width="329" height="717" alt="Screenshot 2026-04-26 173607" src="https://github.com/user-attachments/assets/769699e4-3e8f-4a81-ad2b-26205b3c8bb0" />
  |
-| *(Preview List)* | *(Preview Favorit)* | *(Preview Edit)* |
 
 ---
 
